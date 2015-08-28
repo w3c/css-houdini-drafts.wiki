@@ -4,7 +4,7 @@ This wiki is to help the CSS Houdini record resolutions and open issues, to shar
 
 The CSS Houdini Group welcomes your feedback on our work! Public discussion of our specs happens on the archived public-houdini mailing list.
 
-The scope of the task force can be found at the current charter.
+The scope of the task force can be found at the current [charter](charter).
 
 The task force uses the planning page to coordinate topics for our face-to-face meetings.
 
