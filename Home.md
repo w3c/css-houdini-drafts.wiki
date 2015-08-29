@@ -16,5 +16,5 @@ The task force uses the planning page to coordinate topics for our face-to-face 
 * [specs](specs) - Specifications that Houdini is working on
 * [Meeting Planning Pages](Meeting-Planning-Pages) - Meeting plans and schedules
 * [background](background) - Information on CSS polyfills and related efforts
-* Customers - List of specific projects / groups to validate our work
+* [Customers](Customers) - List of specific projects / groups to validate our work
 
