@@ -1,7 +1,7 @@
 * [fragment tree](Fragment-Tree)
 * css parser
-* css properties and values extensions
-* Font Metrics API
+* [css properties and values extensions](CSS-Properties-and-Values-Extensions)
+* [Font Metrics API](Font-Metrics-API)
 * css paint
 * css layout
 * css scroll extensions
