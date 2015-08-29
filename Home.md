@@ -8,7 +8,7 @@ The CSS Houdini Group welcomes your feedback on our work! Public discussion of o
 
 The scope of the task force can be found at the current [charter](CSS-TAG-Houdini-Task-Force-Charter).
 
-The task force uses the [planning](https://wiki.css-houdini.org/planning) page to coordinate topics for our face-to-face meetings.
+The task force uses the [planning](Meeting-Planning-Pages) page to coordinate topics for our face-to-face meetings.
 
 ## Sections
 
