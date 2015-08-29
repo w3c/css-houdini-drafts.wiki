@@ -63,12 +63,12 @@ am
 pm
 
 * Properties & Values - status of ED, discussion of open questions, are we ready for FPWD?
-* Generalized Cascading Sheets (Lea)
+* [Generalized Cascading Sheets](https://lists.w3.org/Archives/Public/public-houdini/2015Jul/0003.html) (Lea)
 * Custom Layout - summary of current status (ian, greg)
 * Font metrics, lineboxes, their interaction (chris) (jdaggett dialin, friday after 2pm)
 * Non-metric information on a Font object (e.g. OpenType features, Unicode coverage) (chris) (jdaggett dialin, friday after 2pm)
 * Deadrange (or whatever we call it) (chris)
-* Building blocks for pagination (dauwhe)
+* [Building blocks for pagination](https://lists.w3.org/Archives/Public/www-style/2015Aug/0179.html) (dauwhe)
 * Spec and discussions management (shans)
 
 #### Saturday
@@ -90,9 +90,9 @@ pm
 
 ## Proposed Agenda Topics
 
-* Building blocks for pagination (dauwhe)
+* [Building blocks for pagination](https://lists.w3.org/Archives/Public/www-style/2015Aug/0179.html) (dauwhe)
 * Elephants in the room (gregwhitworth) - The apply model for custom properties means that you can’t have two custom properties that apply to the same used values coexisting on the same element. Is being restrictive and relying on user shims the right way to get somewhat future-proofed composition?
-* Generalized Cascading Sheets (Lea)
+* [Generalized Cascading Sheets](https://lists.w3.org/Archives/Public/public-houdini/2015Jul/0003.html) (Lea)
 * prioritization of effort - we think that Custom Paint and Properties & Values are good areas to prioritize because they’re simpler than other areas and can independently provide value (shans, ian, tab)
 Custom Paint - status of ED, discussion of open questions, are we ready for FPWD?
 * Properties & Values - status of ED, discussion of open questions, are we ready for FPWD?
