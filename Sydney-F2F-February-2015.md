@@ -99,31 +99,33 @@ Sunday afternoon
 * Custom Paint
 * Custom CSS Extensions
 
-Actual Agenda
+## Actual Agenda
 
 Saturday
 
-Summaries of topics above, etc.
-Charter proposal
-In-depth discussion of box tree api
+* Summaries of topics above, etc.
+* Charter proposal
+* In-depth discussion of box tree api
+
 Sunday AM
 
-css parsing
-property value extensions
-font metrics
+* css parsing
+* property value extensions
+* font metrics
+
 Sunday PM
 
-custom paint
-custom layout
-input extensions
-asynchrony / threading
-process
-Edit
-IRC Logs
+* custom paint
+* custom layout
+* input extensions
+* asynchrony / threading
+* process
 
-Saturday (txt)
-Sunday (txt)
-Edit
-Travel, Hotels and everything else
+## IRC Logs
 
-See the CSSWG F2F event page
+* [Saturday](http://www.w3.org/2015/02/06-houdini-irc) ([txt](http://www.w3.org/2015/02/06-houdini-irc.txt))
+* [Sunday](http://www.w3.org/2015/02/07-houdini-irc) ([txt](http://www.w3.org/2015/02/07-houdini-irc.txt))
+
+## Travel, Hotels and everything else
+
+[See the CSSWG F2F event page](https://wiki.csswg.org/planning/sydney-2015?&#travel-tofrom-airport)
