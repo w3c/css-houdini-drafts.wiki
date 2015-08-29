@@ -77,7 +77,6 @@ am
 
 * Next f2f meetings
 * Custom Paint - status of ED, discussion of open questions, are we ready for FPWD?
-* Passing data between custom phases (style, layout, paint). Also do want namespacing of that data? (shans)
 * Async Style (compositor worker) - status update and name bikeshedding (vollick)
 * scroll customization (rbyers/vollick)
 
