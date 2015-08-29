@@ -1,0 +1,1 @@
+![](https://github.com/w3c/css-houdini-drafts/blob/master/images/register-property.jpg)
