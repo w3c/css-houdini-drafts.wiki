@@ -22,7 +22,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 |Tantek Çelik           |2015-08-22|2015-08-29|apartment                |UA0990 / UA0991
 |Dave Cramer            |CSSWG F2F |30 Aug    |Hotel Peletier-Haussmann |UA 987 / UA 986
 |Simon Fraser           |??        |??        |??	
-|Dael (not Dean) Jackson|CSSWG F2F |30 Aug    |Apt Share                |AA754 / AA755
+|Dael Jackson|CSSWG F2F |30 Aug    |Apt Share                |AA754 / AA755
 ||Ian Kilpatrick        |??        |??        |??                       |??
 |Chris Lilley           |CSSWG f2f |30 Aug    |Hôtel Eugène en Ville    |AF6207/ AF6248
 |Peter Linss            |CSSWG F2F |??        |??                       |??
