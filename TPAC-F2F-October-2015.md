@@ -10,9 +10,9 @@ Sapporo, Japan at the Sapporo Convention Center, room TBD
 
 (alphabetical by family name)
 
-|Name                   |Arrival   |Departure |Hotel                    |Flight info and notes
-|-----------------------|----------|----------|-------------------------|---------------------
-|Rossen Atanassov       |CSSWG F2F |??        |??                       |??
+|Name                   |Preferred Date|Arrival   |Departure |Hotel                    |Flight info and notes
+|-----------------------|--------------|----------|----------|-------------------------|---------------------
+|Rossen Atanassov       |Thu and/or Fri|  CSSWG F2F |??        |??                       |??
 
 ## Agenda
 * Next f2f planning
