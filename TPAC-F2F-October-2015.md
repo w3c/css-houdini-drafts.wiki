@@ -13,6 +13,7 @@ Sapporo, Japan at the Sapporo Convention Center, room TBD
 |Name                   |Preferred Date|Arrival   |Departure |Hotel                    |Flight info and notes
 |-----------------------|--------------|----------|----------|-------------------------|---------------------
 |Rossen Atanassov       |Thu and/or Fri|  CSSWG F2F |??        |??                     |??
+|Peter Linss            |Fri           |  CSSWG F2F |??        |??                     |??
 |Greg Whitworth         |Thu and/or Fri|  CSSWG F2F |??        |??                     |??
 
 ## Agenda
