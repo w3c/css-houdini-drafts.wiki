@@ -14,6 +14,7 @@ Sapporo, Japan at the Sapporo Convention Center, room TBD
 |-----------------------|--------------|----------|----------|-------------------------|---------------------
 |Rossen Atanassov       |Thu and/or Fri|  CSSWG F2F |??        |??                     |??
 |Peter Linss            |Fri           |  CSSWG F2F |??        |??                     |??
+|Florian Rivoal         |Wednesday     | Sunday   | Saturday (or later)|??             |??     
 
 ## Agenda
 * Next f2f planning
