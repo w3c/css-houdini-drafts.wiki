@@ -8,6 +8,8 @@ Sapporo, Japan at the Sapporo Convention Center, room TBD
 
 ## Participants
 
+Doodle Link: indicate your availability at http://doodle.com/poll/4acs3t47cfp4vc5z
+
 (alphabetical by family name)
 
 |Name                   |Preferred Date|Arrival   |Departure |Hotel                    |Flight info and notes
