@@ -17,6 +17,7 @@ Doodle Link: indicate your availability at http://doodle.com/poll/4acs3t47cfp4vc
 |Rossen Atanassov       |Thu and/or Fri|  CSSWG F2F |??        |??                     |??
 |Peter Linss            |Fri           |  CSSWG F2F |??        |??                     |??
 |Florian Rivoal         |Wednesday     | Sunday   | Saturday (or later)|??             |??     
+|Alan Stearns           |Any           | Saturday | Saturday        |??                     |??
 
 ## Agenda
 * Next f2f planning
