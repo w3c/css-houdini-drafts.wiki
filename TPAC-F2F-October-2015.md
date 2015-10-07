@@ -18,7 +18,7 @@ Doodle Link: indicate your availability at http://doodle.com/poll/4acs3t47cfp4vc
 |Peter Linss            |Fri           |  CSSWG F2F |??        |??                     |??
 |Florian Rivoal         |Wednesday     | Sunday   | Saturday (or later)|??             |??     
 |Alan Stearns           |Any           | Saturday | Saturday        |??                     |??
-|Steve Zilles           |Fri           | Sunday   | Saturday   | Mecure Sappora        | All Nippon Airways  290 
+|Steve Zilles           |Fri           | Sunday   | Saturday   | Mercure Sapporo       | All Nippon Airways  290 
 
 ## Agenda
 * Next f2f planning
