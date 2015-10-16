@@ -2,6 +2,8 @@
 * Dates: Friday-Saturday, August 28-29, 2015
 * Following a [CSS Working Group meeting](https://wiki.csswg.org/planning/paris-2015)
 
+## Meeting Minutes
+
 ## Location
 
 [Mozilla Paris](https://wiki.mozilla.org/Paris), 16bis Boulevard Montmartre, 75009 Paris, France
