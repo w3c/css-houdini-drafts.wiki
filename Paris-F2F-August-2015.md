@@ -3,6 +3,12 @@
 * Following a [CSS Working Group meeting](https://wiki.csswg.org/planning/paris-2015)
 
 ## Meeting Minutes
+Friday, 28 August:
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0010.html) Script API, Elephants in the Room
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0011.html) CSSOM2
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0012.html) Properties and Values, Generalized Cascading Sheets
+* [Part IV](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0013.html) Font Metrics, Lineboxes, and Their Interaction, Custom Layouts
+* [Part V](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0014.html) DeadRange, Building Blocks for Pagination, Spec Management, Issue Tracking on the Mailing List vs GitHub
 
 ## Location
 
