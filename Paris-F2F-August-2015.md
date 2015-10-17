@@ -11,10 +11,10 @@ Friday, 28 August:
 * [Part V](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0014.html) DeadRange, Building Blocks for Pagination, Spec Management, Issue Tracking on the Mailing List vs GitHub
 
 Saturday, 29 August:
-*[Part I](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0015.html) Next F2F Meeting, Custom Paint
-*[Part II](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0016.html) Async Style
-*[Part III](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0017.html) Scroll Customization, Rendering Pipeline, Passing Data Between Custom Phases
-*[Part IV](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0018.html) Prioritization of Effort
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0015.html) Next F2F Meeting, Custom Paint
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0016.html) Async Style
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0017.html) Scroll Customization, Rendering Pipeline, Passing Data Between Custom Phases
+* [Part IV](https://lists.w3.org/Archives/Public/public-houdini/2015Oct/0018.html) Prioritization of Effort
 
 ## Location
 
