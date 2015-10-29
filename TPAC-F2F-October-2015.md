@@ -21,4 +21,9 @@ Doodle Link: indicate your availability at http://doodle.com/poll/4acs3t47cfp4vc
 |Steve Zilles           |Fri           | Sunday   | Saturday   | Mercure Sapporo       | All Nippon Airways  290 
 
 ## Agenda
-* Next f2f planning
+* Properties and values
+* Processors aka Isolatad Workes, aka Worklets
+* Paintlets
+* Scrolllets
+* Progress on typed OM
+* The model
