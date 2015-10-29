@@ -22,8 +22,9 @@ Doodle Link: indicate your availability at http://doodle.com/poll/4acs3t47cfp4vc
 
 ## Agenda
 * Properties and values
-* Processors aka Isolatad Workes, aka Worklets
+* Processors aka Isolated Workers, aka Worklets
 * Paintlets
 * Scrolllets
 * Progress on typed OM
 * The model
+* Next f2f goals
