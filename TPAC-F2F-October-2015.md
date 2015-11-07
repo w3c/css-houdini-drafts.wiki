@@ -1,6 +1,13 @@
 * Host: W3C
-* Dates: TBD, (between October 28-30, 2015)
+* Dates: October 29, 2015
 * Following a [CSS Working Group meeting](https://wiki.csswg.org/planning/tpac-2015)
+
+## Meeting Minutes
+Thursday, 29 October:
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2015Nov/0000.html) Agenda, Model of CSS Houdini
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2015Nov/0001.html) Properties and Values, Paint API
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2015Nov/0002.html) Scrolling, Typed OM, Worklets/Whatever They're Called, Next F2F
+
 
 ## Location
 
