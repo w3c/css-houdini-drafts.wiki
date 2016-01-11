@@ -34,6 +34,9 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------|-----------|---------------------------------------|-------------------------
 |Alan Stearns     |Jan 26   |Feb 6      | Glebe Apt.                            |??
 |Simon Fraser     |??       |??         |??                                     |??
+|Ian Kilpatrick   |Jan 26   |Feb 7      | ??                                    |??
+
+_**Please note that Jan 26 is a public holiday in Australia**_
 
 ## More information
 
