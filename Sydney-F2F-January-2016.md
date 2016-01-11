@@ -32,6 +32,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 
 | Name            | Arrival | Departure | Hotel                                 | Flight info and notes
 |-----------------|---------|-----------|---------------------------------------|-------------------------
+|Alan Stearns     |Jan 26   |Feb 6      | Glebe Apt.                            |??
 |Simon Fraser     |??       |??         |??                                     |??
 
 ## More information
