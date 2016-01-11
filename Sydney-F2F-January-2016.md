@@ -7,3 +7,39 @@
 ## Adjacent meetings
 * 2016-02-01..03 [CSS WG Meeting] (https://wiki.csswg.org/planning/sydney-2016) in Sydney
 * 2016-02-04..06 [SVG WG Meeting] (http://www.w3.org/Graphics/SVG/WG/wiki/F2F/Sydney_2016) in Sydney
+
+## Place
+
+Google Sydney: Level 5, 48 Pirrama Road, Pyrmont
+
+[This map] (https://www.google.com/maps/d/edit?mid=zJ65I1F7fhHg.kXMVcT5RKNhU) might help.
+
+### Meeting Rooms
+
+The meeting will be held in Corroboree, on Level 5, opposite reception.
+
+### Instructions for arrival:
+
+Please come directly up to level 5. A security guard will let you in and I will have a badge for you.
+
+If you arrive after 9:30am, please either:
+* call Shane Stephens on +61 405 491 744; or
+* log on to the free GoogleGuest wifi (which should be accessible from the ground floor) and ping someone on #css.
+
+## Participants
+
+Please, put your name in this table if you plan to participate (alphabetical order by given name):
+
+| Name            | Arrival | Departure | Hotel                                 | Flight info and notes
+|-----------------|---------|-----------|---------------------------------------|-------------------------
+|??               |??       |??         |??                                     |??
+
+## More information
+
+Please see the [CSS WG meeting](https://wiki.csswg.org/planning/sydney-2016) planning pages.
+
+## Proposed topics
+
+Where's my hoverboard?
+
+ 
