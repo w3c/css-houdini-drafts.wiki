@@ -38,6 +38,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Peter Linss      |Jan 27         |Feb 8         |Novotel Darling Harbor                 |Car/UA840
 |Rick Byers       |Jan 28         |Feb 2         |??                                     | AA72/AA73
 |Simon Fraser     |??             |??            |??                                     |??
+|Dean Jackson     |??             |??            |??                                     |??
 _**Please note that Jan 26 is a public holiday in Australia**_
 
 ## More information
