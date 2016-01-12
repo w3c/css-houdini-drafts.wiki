@@ -33,9 +33,10 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 | Name            | Arrival | Departure | Hotel                                 | Flight info and notes
 |-----------------|---------|-----------|---------------------------------------|-------------------------
 |Alan Stearns     |Jan 26   |Feb 6      | Glebe Apt.                            |??
-|Simon Fraser     |??       |??         |??                                     |??
 |Ian Kilpatrick   |Jan 26   |Feb 7      | ??                                    |??
+|Peter Linss      |Jan 27   |Feb 8      |Novotel Darling Harbor                 |Car/UA840
 |Rick Byers       |Jan 28   |Feb 2      | ??                                    | AA72/AA73
+|Simon Fraser     |??       |??         |??                                     |??
 _**Please note that Jan 26 is a public holiday in Australia**_
 
 ## More information
