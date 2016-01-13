@@ -39,6 +39,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Rick Byers       |Jan 28         |Feb 2         |??                                     | AA72/AA73
 |Simon Fraser     |??             |??            |??                                     |??
 |Dean Jackson     |??             |??            |??                                     |??
+|Rossen Atanassov |Jan 29         |Feb 8         |??                                     |??
 _**Please note that Jan 26 is a public holiday in Australia**_
 
 ## More information
@@ -47,6 +48,7 @@ Please see the [CSS WG meeting](https://wiki.csswg.org/planning/sydney-2016) pla
 
 ## Proposed topics
 
-Where's my hoverboard?
+* Custom Layout
+* Where's my hoverboard?
 
  
