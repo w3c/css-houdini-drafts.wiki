@@ -41,6 +41,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Dean Jackson     |??             |??            |??                                     |??
 |Rossen Atanassov |Jan 29         |Feb 8         |??                                     |??
 |Greg Whitworth   |Jan 27         |Feb 4         |??                                     |??
+|Xidorn Quan      | -             | -            | -                                     | -
 _**Please note that Jan 26 is a public holiday in Australia**_
 
 ## More information
