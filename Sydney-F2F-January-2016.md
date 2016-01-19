@@ -34,9 +34,11 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |Jan 26         |Feb 6         |Glebe Apt.                             |??
 |Emil Eklund      |??             |??            |??                                     | Observing
+|Elliot Sprehn    |??             |??            |??                                     |??
 |Ian Kilpatrick   |Jan 26         |Feb 7         |??                                     |??
 |L. David Baron   |29 Jan, 14:35  |6 Feb, 14:30  |Airbnb / ??                            |ANZ119 / UAL870
 |Levi Weintraub   |??             |??            |??                                     | Observing
+|Ojan Vafai       |??             |??            |??                                     |??
 |Peter Linss      |Jan 27         |Feb 8         |Novotel Darling Harbor                 |Car/UA840
 |Rick Byers       |Jan 28         |Feb 2         |??                                     | AA72/AA73
 |Simon Fraser     |??             |??            |??                                     |??
