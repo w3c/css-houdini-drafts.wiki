@@ -38,6 +38,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Peter Linss      |Jan 27         |Feb 8         |Novotel Darling Harbor                 |Car/UA840
 |Rick Byers       |Jan 28         |Feb 2         |??                                     | AA72/AA73
 |Simon Fraser     |??             |??            |??                                     |??
+| Steve Zilles | Jan 27 | Feb 4 | Merton Serviced Apartments | UA |
 |Dean Jackson     |??             |??            |??                                     |??
 |Rossen Atanassov |Jan 29         |Feb 8         |??                                     |??
 |Greg Whitworth   |Jan 27         |Feb 4         |??                                     |??
