@@ -35,7 +35,10 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Alan Stearns     |Jan 26         |Feb 6         |Glebe Apt.                             |??
 |Emil Eklund      |??             |??            |??                                     | Observing
 |Elliot Sprehn    |??             |??            |??                                     |??
+|Hyojin Song      |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
 |Ian Kilpatrick   |Jan 26         |Feb 7         |??                                     |??
+|Jihye Hong       |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
+|Joone Hur        |Jan 29         |Feb 5         |Airbnb                                 |UA863 / UA870
 |L. David Baron   |29 Jan, 14:35  |6 Feb, 14:30  |Airbnb / ??                            |ANZ119 / UAL870
 |Levi Weintraub   |??             |??            |??                                     | Observing
 |Ojan Vafai       |??             |??            |??                                     |??
