@@ -33,6 +33,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |Jan 26         |Feb 6         |Glebe Apt.                             |??
+|Bert Bos         |Jan 29         |Feb 4         |The Haven Glebe                        |VA891/VA640
 |Emil Eklund      |??             |??            |??                                     | Observing
 |Elliott Sprehn   |Jan 28         |Feb 3         | 1888 Hotel                            | ??
 |Hyojin Song      |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
