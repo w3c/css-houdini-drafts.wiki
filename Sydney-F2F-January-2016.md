@@ -59,7 +59,8 @@ Please see the [CSS WG meeting](https://wiki.csswg.org/planning/sydney-2016) pla
 
 ## Proposed topics
 
-* Custom Layout
-* Where's my hoverboard?
+* How we got here (rossen)
+* Custom Layout (ikilpatrick)
+
 
  
