@@ -34,7 +34,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |Jan 26         |Feb 6         |Glebe Apt.                             |??
 |Emil Eklund      |??             |??            |??                                     | Observing
-|Elliot Sprehn    |??             |??            |??                                     |??
+|Elliott Sprehn   |Jan 28         |Feb 3         | 1888 Hotel                            | ??
 |Hyojin Song      |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
 |Ian Kilpatrick   |Jan 26         |Feb 7         |??                                     |??
 |Jihye Hong       |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
