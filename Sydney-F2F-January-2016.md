@@ -34,10 +34,13 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |Jan 26         |Feb 6         |Glebe Apt.                             |??
 |Bert Bos         |Jan 29         |Feb 4         |The Haven Glebe                        |VA891/VA640
+|Dean Jackson     |??             |??            |??                                     |??
 |Emil Eklund      |??             |??            |??                                     | Observing
 |Elliott Sprehn   |Jan 28         |Feb 3         | 1888 Hotel                            | ??
+|Greg Whitworth   |Jan 27         |Feb 4         |??                                     |??
 |Hyojin Song      |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
 |Ian Kilpatrick   |Jan 26         |Feb 7         |??                                     |??
+|Jet Villegas     | -             | -            | -                                     | -
 |Jihye Hong       |Jan 30         |Feb 4         |Airbnb                                 |OZ601 / OZ602
 |Joone Hur        |Jan 29         |Feb 5         |Airbnb                                 |UA863 / UA870
 |L. David Baron   |29 Jan, 14:35  |6 Feb, 14:30  |Airbnb / ??                            |ANZ119 / UAL870
@@ -45,14 +48,12 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Ojan Vafai       |??             |??            |??                                     |??
 |Peter Linss      |Jan 27         |Feb 8         |Novotel Darling Harbor                 |Car/UA840
 |Rick Byers       |Jan 28         |Feb 2         |??                                     | AA72/AA73
-|Simon Fraser     |??             |??            |??                                     |??
-| Steve Zilles | Jan 27 | Feb 4 | Merton Serviced Apartments | UA |
-|Surma            |Jan 27         |Feb 6         | 1888 Hotel                            |BA15 / BA16
-|Dean Jackson     |??             |??            |??                                     |??
 |Rossen Atanassov |Jan 29         |Feb 8         |??                                     |??
-|Greg Whitworth   |Jan 27         |Feb 4         |??                                     |??
+|Simon Fraser     |??             |??            |??                                     |??
+|Steve Zilles     |Jan 27         |Feb 4         |Merton Serviced Apartments             |UA 
+|Surma            |Jan 27         |Feb 6         | 1888 Hotel                            |BA15 / BA16
+|Tantek           |2016-030       |2016-035      |Airbnb                                 |UA863 / UA870
 |Xidorn Quan      | -             | -            | -                                     | -
-|Jet Villegas     | -             | -            | -                                     | -
 
 _**Please note that Jan 26 is a public holiday in Australia**_
 
