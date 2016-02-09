@@ -50,6 +50,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Rick Byers       |Jan 28         |Feb 2         |??                                     | AA72/AA73
 |Rossen Atanassov |Jan 29         |Feb 8         |??                                     |??
 |Simon Fraser     |??             |??            |??                                     |??
+|Simon Pieters    |??             |??            |??                                     |??
 |Steve Zilles     |Jan 27         |Feb 4         |Merton Serviced Apartments             |UA 
 |Surma            |Jan 27         |Feb 6         | 1888 Hotel                            |BA15 / BA16
 |Tantek           |2016-030       |2016-035      |Airbnb                                 |UA863 / UA870
