@@ -8,6 +8,19 @@
 * 2016-02-01..03 [CSS WG Meeting] (https://wiki.csswg.org/planning/sydney-2016) in Sydney
 * 2016-02-04..06 [SVG WG Meeting] (http://www.w3.org/Graphics/SVG/WG/wiki/F2F/Sydney_2016) in Sydney
 
+## Meeting Minutes
+Saturday, January 30:
+* [Part I] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0003.html) Agenda and Goal Setting
+* [Part II] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0004.html) Properties and Values API
+* [Part III] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0005.html) Worklets, CSS Paint
+* [Part IV] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0006.html) Typed OM
+
+Sunday, January 31:
+* [Part I] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0007.html) Updates from Yesterday, Process Model
+* [Part II] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0008.html) Layout API
+* [Part III] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0009.html) Font Metrics, Composited Scrolling and Animation
+* [Part IV] (https://lists.w3.org/Archives/Public/public-houdini/2016Feb/0010.html) Scrolling Extensibility, Meeting Wrap-Up 
+
 ## Place
 
 Google Sydney: Level 5, 48 Pirrama Road, Pyrmont
