@@ -25,6 +25,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
+|L. David Baron   |N/A            |N/A           |home                                   |BART
 |Peter Linss      |May 08         |May 13        |??                                     |
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 
