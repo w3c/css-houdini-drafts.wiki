@@ -32,6 +32,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
+|Tab Atkins       |N/A            |N/A           |home                                   |N/A
 ## More information
 
 Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
