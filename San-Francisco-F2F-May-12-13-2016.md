@@ -23,6 +23,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
+|Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 
 
