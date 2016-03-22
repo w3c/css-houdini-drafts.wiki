@@ -1,0 +1,35 @@
+# San Francisco F2F January 30-31 2016
+
+* Host: Google
+* Dates: Thursday-Friday, May 12-13, 2016 (immediately after the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016))
+* Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:30pm as required.
+
+## Place
+
+Google San Francisco: 345 Spear St, San Francisco, CA
+
+[This map] (https://www.google.com/maps/place/Google+SF/@37.7900515,-122.3923805,17z/data=!3m2!4b1!5s0x808580700892716d:0xd104ce6ddb61b683!4m2!3m1!1s0x8085806415f06bdf:0xf048a8b5bd7b0cf3) might help.
+
+### Meeting Rooms
+
+TBD
+
+### Instructions for arrival:
+
+
+## Participants
+
+Please, put your name in this table if you plan to participate (alphabetical order by given name):
+
+| Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
+|-----------------|---------------|--------------|---------------------------------------|-------------------------
+|Rossen Atanassov |May 09         |May 15        |??                                     |??
+
+
+## More information
+
+Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
+
+## Proposed topics
+
+* Anyone? 
