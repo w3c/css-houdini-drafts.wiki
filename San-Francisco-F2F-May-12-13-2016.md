@@ -1,4 +1,4 @@
-# San Francisco F2F January 30-31 2016
+# San Francisco F2F May 12-13 2016
 
 * Host: Google
 * Dates: Thursday-Friday, May 12-13, 2016 (immediately after the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016))
@@ -25,11 +25,11 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
+|Jet Villegas     |N/A            |N/A           |home                                   |bike
 |L. David Baron   |N/A            |N/A           |home                                   |BART
 |Peter Linss      |May 08         |May 13        |??                                     |
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
-|Jet Villegas |N/A         |N/A        |home                                     |bike
-
+|Shane Stephens   |??             |??            |??                                     |??
 
 ## More information
 
