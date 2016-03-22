@@ -28,6 +28,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |L. David Baron   |N/A            |N/A           |home                                   |BART
 |Peter Linss      |May 08         |May 13        |??                                     |
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
+|Jet Villegas |N/A         |N/A        |home                                     |bike
 
 
 ## More information
