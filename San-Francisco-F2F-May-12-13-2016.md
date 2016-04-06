@@ -28,7 +28,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
 |Jet Villegas     |N/A            |N/A           |home                                   |bike
 |L. David Baron   |N/A            |N/A           |home                                   |BART
-|Peter Linss      |May 08         |May 13        |??                                     |
+|Peter Linss      |May 08         |May 13        |Marriott Courtyard                     |UA370/UA394
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
