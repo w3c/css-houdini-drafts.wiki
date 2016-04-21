@@ -39,4 +39,5 @@ Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-20
 
 ## Proposed topics
 
-* Anyone? 
+* CSS Paint API - overview of image drawing + update.
+* CSS Layout API - update (assuming I get time to write an updated version - Ian)
