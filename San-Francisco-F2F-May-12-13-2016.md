@@ -25,6 +25,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
 |Daniel Holbert   |N/A            |N/A           |home                                   |Caltrain
+|Hiroshi Sakakibara|??            |??            |??                                     |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
 |Jet Villegas     |N/A            |N/A           |home                                   |bike
 |L. David Baron   |N/A            |N/A           |home                                   |BART
@@ -33,6 +34,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Shane Stephens   |??             |??            |??                                     |??
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
+|Takao Baba       |??             |??            |??                                     |??
 ## More information
 
 Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
