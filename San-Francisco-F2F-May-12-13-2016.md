@@ -28,8 +28,8 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Hiroshi Sakakibara|??            |??            |??                                     |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
 |Jet Villegas     |N/A            |N/A           |home                                   |bike
-|Jihye Hong       |May 09         |May 13        |Courtyard                              |bike
-|L. David Baron   |N/A            |N/A           |home                                   |OZ
+|Jihye Hong       |May 09         |May 13        |Courtyard                              |OZ
+|L. David Baron   |N/A            |N/A           |home                                   |BART
 |Peter Linss      |May 08         |May 13        |Marriott Courtyard                     |UA370/UA394
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
