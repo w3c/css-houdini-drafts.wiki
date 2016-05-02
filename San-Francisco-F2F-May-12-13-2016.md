@@ -30,7 +30,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Jet Villegas     |N/A            |N/A           |home                                   |bike
 |Jihye Hong       |May 09         |May 13        |Courtyard                              |OZ
 |L. David Baron   |N/A            |N/A           |home                                   |BART
-|Peter Linss      |May 08         |May 13        |Marriott Courtyard                     |UA370/UA394
+|Peter Linss      |May 08         |May 14        |Marriott Courtyard                     |UA1271/UA497
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
