@@ -25,6 +25,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
 |Daniel Holbert   |N/A            |N/A           |home                                   |Caltrain
+|Edward O'Connor  |??             |??            |home                                   |N/A
 |Hiroshi Sakakibara|??            |??            |??                                     |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
 |Jet Villegas     |N/A            |N/A           |home                                   |bike
