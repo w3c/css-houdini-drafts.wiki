@@ -36,6 +36,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
 |Takao Baba       |??             |??            |??                                     |??
+|Simon Fraser     |??             |??            |home                                   |N/A
 ## More information
 
 Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
