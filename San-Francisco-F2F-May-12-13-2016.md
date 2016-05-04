@@ -28,18 +28,19 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Edward O'Connor  |??             |??            |home                                   |N/A
 |Hiroshi Sakakibara|??            |??            |??                                     |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
+|Ian Vollick      |May 08         |May 14        |Holiday Inn, Civic Center              |??
 |Jet Villegas     |N/A            |N/A           |home                                   |bike
 |Jihye Hong       |May 09         |May 13        |Courtyard                              |OZ
 |L. David Baron   |N/A            |N/A           |home                                   |BART
 |Max Dunn         |N/A            |N/A           |home                                   |BART
 |Peter Linss      |May 08         |May 14        |Marriott Courtyard                     |UA1271/UA497
+|Rick Byers       |May 09         |May 14        |Holiday Inn, Civic Center              |AC737/AC758
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
 |Takao Baba       |??             |??            |??                                     |??
 |Simon Fraser     |??             |??            |home                                   |N/A
-|Ian Vollick      |May 08         |May 14        |Holiday Inn, Civic Center              |??
 ## More information
 
 Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
