@@ -39,6 +39,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
 |Takao Baba       |??             |??            |??                                     |??
 |Simon Fraser     |??             |??            |home                                   |N/A
+|Ian Vollick      |May 08         |May 14        |Holiday Inn, Civic Center              |??
 ## More information
 
 Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
