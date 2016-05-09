@@ -35,6 +35,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Max Dunn         |N/A            |N/A           |home                                   |BART
 |Peter Linss      |May 08         |May 14        |Marriott Courtyard                     |UA1271/UA497
 |Rick Byers       |May 09         |May 14        |Holiday Inn, Civic Center              |AC737/AC758
+|Rob Flack        |May 08         |May 14        |Holiday Inn, Civic Center              |AC739/AC756
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
 |Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
