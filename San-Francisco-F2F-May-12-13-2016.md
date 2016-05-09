@@ -38,7 +38,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Rob Flack        |May 08         |May 14        |Holiday Inn, Civic Center              |AC739/AC756
 |Rossen Atanassov |May 09         |May 15        |??                                     |??
 |Shane Stephens   |??             |??            |??                                     |??
-|Surma(?)         |May 08         |May 23        |Dinah’s Garden in MTV                  |??
+|Surma            |May 08         |May 23        |Dinah’s Garden in MTV                  |??
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
 |Takao Baba       |??             |??            |??                                     |??
 |Simon Fraser     |??             |??            |home                                   |N/A
