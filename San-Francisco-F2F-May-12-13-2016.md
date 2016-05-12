@@ -43,6 +43,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Surma            |May 08         |May 23        |Dinah’s Garden in MTV                  |??
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
 |Takao Baba       |??             |??            |??                                     |??
+|Tantek Çelik     |N/A            |N/A           |home                                   |N/A
 |Simon Fraser     |??             |??            |home                                   |N/A
 |Simon Pieters    |May 08         |May 13        |hober Inn                              |UA7063+UA949 / UA926+UA9070
 
