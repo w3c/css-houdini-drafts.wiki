@@ -24,6 +24,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
+|Chris Lilley     |May 07         |May 15        |AirBnB                                 |UA783 / UA 242
 |Daniel Holbert   |N/A            |N/A           |home                                   |Caltrain
 |Edward O'Connor  |??             |??            |home                                   |N/A
 |Emil A Eklund    |??             |??            |home                                   |N/A
