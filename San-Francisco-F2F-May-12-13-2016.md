@@ -26,6 +26,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Alan Stearns     |May 08         |May 14        |AirBnB across the street               |??
 |Daniel Holbert   |N/A            |N/A           |home                                   |Caltrain
 |Edward O'Connor  |??             |??            |home                                   |N/A
+|Emil A Eklund    |??             |??            |home                                   |N/A
 |Hiroshi Sakakibara|??            |??            |??                                     |??
 |Ian Kilpatrick   |N/A            |N/A           |??                                     |Caltrain
 |Ian Vollick      |May 08         |May 14        |Holiday Inn, Civic Center              |??
