@@ -44,6 +44,8 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Tab Atkins       |N/A            |N/A           |home                                   |N/A
 |Takao Baba       |??             |??            |??                                     |??
 |Simon Fraser     |??             |??            |home                                   |N/A
+|Simon Pieters    |May 08         |May 13        |hober Inn                              |UA7063+UA949 / UA926+UA9070
+
 ## More information
 
 Please see the [CSS WG meeting](https://wiki.csswg.org/planning/san-francisco-2016) planning pages.
