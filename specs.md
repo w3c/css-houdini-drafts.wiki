@@ -1,4 +1,5 @@
-View latest CSS Houdini spec drafts: https://drafts.css-houdini.org/ (http://dev.w3.org/houdini/ redirects there)
+View latest CSS Houdini spec drafts: https://drafts.css-houdini.org/
+(http://dev.w3.org/houdini/ redirects there)
 
 GitHub repository: https://github.com/w3c/css-houdini-drafts
 
