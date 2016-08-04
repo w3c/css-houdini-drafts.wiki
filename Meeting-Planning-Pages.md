@@ -2,7 +2,7 @@ This is the CSS Houdini's planning space. See also [How to host a CSS Working Gr
 
 ## Upcoming Meetings
 * 2016-05-12..13 [San Francisco F2F May 2016] (San-Francisco-F2F-May-12-13-2016) (Google, San Francisco)
-* 2016-09-23..24 [TPAC F2F September 2016] Lisbon, Portugal 
+* 2016-09-22 [TPAC F2F September 2016] Lisbon, Portugal 
 
 ## Past Meetings
 * 2016-01-30..31 [Sydney F2F January 2016](Sydney-F2F-January-2016) (Google, Sydney)
