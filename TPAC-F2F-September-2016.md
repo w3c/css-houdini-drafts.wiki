@@ -19,5 +19,6 @@ Worklet
 
 
 #Overflow Topics:
-Async Append
-IntersectionObserver v2
+* Async Append
+* IntersectionObserver v2
+* ResizeObserver
