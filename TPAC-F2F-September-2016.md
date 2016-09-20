@@ -16,6 +16,9 @@ Layout API
 Worklet
 * Preventing side effects (https://github.com/w3c/css-houdini-drafts/issues/308)
 
+AnimationWorklet ("composited scrolling effects")
+* https://github.com/majido/animation-worklet-proposal/blob/gh-pages/README.md
+
 
 #Overflow Topics:
 * Async Append
