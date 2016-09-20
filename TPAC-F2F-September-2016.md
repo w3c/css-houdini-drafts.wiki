@@ -7,7 +7,6 @@ Typed OM
 Properties & values
 * revisit the grammar issue. Objects or strings or both?
 * introduce custom resources (https://github.com/w3c/css-houdini-drafts/issues/215)
-* what should we do about customColor? (https://github.com/w3c/css-houdini-drafts/issues/247)
 * no-escape parsing mode idea.
 * should property deregistration be possible? We don’t allow custom element deregistration.
 
