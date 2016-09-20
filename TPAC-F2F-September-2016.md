@@ -11,6 +11,10 @@ Properties & values
 * no-escape parsing mode idea.
 * should property deregistration be possible? We don’t allow custom element deregistration.
 
+Layout API
+* Update on changes (see current draft) + scope for v1.
+
+
 #Overflow Topics:
 Async Append
 IntersectionObserver v2
