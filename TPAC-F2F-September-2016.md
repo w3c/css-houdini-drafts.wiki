@@ -14,6 +14,9 @@ Properties & values
 Layout API
 * Update on changes (see current draft) + scope for v1.
 
+Worklet
+* Preventing side effects (https://github.com/w3c/css-houdini-drafts/issues/308)
+
 
 #Overflow Topics:
 Async Append
