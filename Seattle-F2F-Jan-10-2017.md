@@ -16,3 +16,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Francios Remy    |n/a            |n/a           |home                                   |home
 |Rossen Atanassov |n/a            |n/a           |home                                   |home
+|Simon Pieters | | | |
