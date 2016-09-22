@@ -24,3 +24,4 @@ AnimationWorklet ("composited scrolling effects")
 * Async Append
 * IntersectionObserver v2
 * ResizeObserver
+* Parser API
