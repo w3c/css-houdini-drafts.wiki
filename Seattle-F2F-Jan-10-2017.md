@@ -1,0 +1,18 @@
+#Seattle F2F Jan 10, 2017
+* Host: Microsoft
+* Date: Tuesday, Jan 10, 2016 (immediately before the CSS WG meeting)
+* Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:30pm as required.
+
+##Location
+***
+Tentatively Seattle, WA. Backup location is Redmond, WA
+
+## Participants
+
+Please, put your name in this table if you plan to participate (alphabetical order by given name):
+
+| Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
+|-----------------|---------------|--------------|---------------------------------------|-------------------------
+|Greg Whitworth   |n/a            |n/a           |home                                   |home
+|Francios Remy    |n/a            |n/a           |home                                   |home
+|Rossen Atanassov |n/a            |n/a           |home                                   |home
