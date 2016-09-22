@@ -23,5 +23,5 @@ AnimationWorklet ("composited scrolling effects")
 #Overflow Topics:
 * ResizeObserver: https://github.com/WICG/ResizeObserver/blob/master/explainer.md
 * IntersectionObserver v2
-* Async Append
+* Async Append: https://github.com/drufball/async-append/blob/master/EXPLAINER.md
 * Parser API
