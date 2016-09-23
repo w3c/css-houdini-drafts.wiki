@@ -13,7 +13,8 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
-|Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Francios Remy    |n/a            |n/a           |home                                   |home
+|Greg Whitworth   |n/a            |n/a           |home                                   |home
+|Peter Linss | | | |
 |Rossen Atanassov |n/a            |n/a           |home                                   |home
 |Simon Pieters | | | |
