@@ -14,6 +14,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Emil A Eklund    |TBD            |TBD           |TBD                                    |TBD
+|Ojan Vafai    |TBD            |TBD           |TBD                                    |TBD
 |Francios Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Hiroshi Sakakibara | | | |
