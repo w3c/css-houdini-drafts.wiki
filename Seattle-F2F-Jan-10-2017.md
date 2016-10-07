@@ -1,6 +1,6 @@
 #Seattle F2F Jan 10, 2017
 * Host: Microsoft
-* Date: Tuesday, Jan 10, 2016 (immediately before the CSS WG meeting)
+* Date: Tuesday, Jan 10, 2017 (immediately before the CSS WG meeting)
 * Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:30pm as required.
 
 ##Location
