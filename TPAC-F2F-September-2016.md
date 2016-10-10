@@ -1,3 +1,8 @@
+#Meeting Minutes:
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2016Oct/0000.html): Layout API, Worklets
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2016Oct/0001.html): Typed OM, Stringification behavior, CR for Paint, Appropriate string representation to use in specified style
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2016Oct/0002.html): Next F2F, AnimationWorklet, Serialization of TypedOM, Properties and Values
+
 #Agenda Topics:
 
 Typed OM
