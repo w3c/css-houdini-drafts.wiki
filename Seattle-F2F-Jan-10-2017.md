@@ -18,6 +18,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Francios Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Hiroshi Sakakibara | | | |
+|Jen Simmons | | | |
 |Peter Linss | | | |
 |Rossen Atanassov |n/a            |n/a           |home                                   |home
 |Simon Pieters | | | |
