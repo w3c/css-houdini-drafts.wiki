@@ -1,7 +1,7 @@
 #Seattle F2F Jan 10, 2017
 * Host: Microsoft
 * Date: Tuesday, Jan 10, 2017 (immediately before the CSS WG meeting)
-* Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:30pm as required.
+* Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:00pm as required.
 
 ##Location
 SLU Discovery Center, 101 Westlake Ave. N., Seattle, WA 98109
