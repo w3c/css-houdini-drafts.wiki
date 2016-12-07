@@ -4,8 +4,7 @@
 * Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:30pm as required.
 
 ##Location
-***
-Tentatively Seattle, WA. Backup location is Redmond, WA
+SLU Discovery Center, 101 Westlake Ave. N., Seattle, WA 98109
 
 ## Participants
 
