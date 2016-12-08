@@ -24,3 +24,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Shane Stephens   |10 Jan 0658    |13 Jan 1722   |TBD                                    |DL2218 / DL1760
 |Simon Pieters | | | |
 |Surma            |TBD            |TBD           |TBD                                    |
+|Elliott Sprehn   |TBD            |TBD           |TBD                                    |
