@@ -17,6 +17,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Francios Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Hiroshi Sakakibara | | | |
+|Ian Kilpatrick | | | |
 |L. David Baron   |9 Jan 20:48    |13 Jan 20:45  |TBD                                    |UA1688 / AS300
 |Ojan Vafai    |TBD            |TBD           |TBD                                    |TBD
 |Peter Linss | | | |
