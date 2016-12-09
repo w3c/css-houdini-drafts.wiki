@@ -13,6 +13,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
 |Alan Stearns    |n/a            |n/a           |home                                    |n/a
+|Bert Bos         |9 Jan 11:25    |14 Jan 12:58  |TBD                                    |DL143 / AF3653
 |Emil A Eklund    |TBD            |TBD           |TBD                                    |TBD
 |Francios Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
