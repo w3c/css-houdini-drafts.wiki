@@ -25,6 +25,6 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Peter Linss | | | |
 |Rossen Atanassov |n/a            |n/a           |home                                   |home
 |Shane Stephens   |10 Jan 0658    |13 Jan 1722   |TBD                                    |DL2218 / DL1760
-|Simon Pieters | | | |
+|Simon Pieters |9 Jan|13 Jan|La Quinta Inn & Suites Seattle Downtown|FI 307 + FI 681 / FI 680 + FI 306|
 |Surma            |TBD            |TBD           |TBD                                    |
 |Elliott Sprehn   |TBD            |TBD           |TBD                                    |
