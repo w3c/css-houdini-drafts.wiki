@@ -28,3 +28,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Simon Pieters |9 Jan|13 Jan|La Quinta Inn & Suites Seattle Downtown|FI 307 + FI 681 / FI 680 + FI 306|
 |Surma            |TBD            |TBD           |TBD                                    |
 |Elliott Sprehn   |TBD            |TBD           |TBD                                    |
+|Jack Moffitt     |TBD            |TBD           |TBD                                    |
