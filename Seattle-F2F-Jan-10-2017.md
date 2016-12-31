@@ -29,3 +29,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Surma            |6 Jan          |14 Jan        |Hilton Seattle                         | BA49, BA48
 |Elliott Sprehn   |TBD            |TBD           |TBD                                    |
 |Jack Moffitt     |TBD            |TBD           |TBD                                    |
+|Philip Walton    |9 Jan          |14 Jan        |Westin Seattle                         | UA322, UA816
