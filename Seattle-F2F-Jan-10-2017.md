@@ -12,21 +12,22 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
-|Alan Stearns    |n/a            |n/a           |home                                    |n/a
+|Alan Stearns     |n/a            |n/a           |home                                   |n/a
 |Bert Bos         |9 Jan 11:25    |14 Jan 12:58  |TBD                                    |DL143 / AF3653
+|Chris Wilson     |n/a            |n/a           |home                                   |n/a
+|Elliott Sprehn   |TBD            |TBD           |TBD                                    |
 |Emil A Eklund    |TBD            |TBD           |TBD                                    |TBD
 |Francios Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Hiroshi Sakakibara | | | |
 |Ian Kilpatrick | | | |
+|Jack Moffitt     |TBD            |TBD           |TBD                                    |
 |Jet Villegas | | | |
 |L. David Baron   |9 Jan 20:48    |13 Jan 20:45  |TBD                                    |UA1688 / AS300
 |Ojan Vafai    |TBD            |TBD           |TBD                                    |TBD
 |Peter Linss      |9 Jan 15:00    |14 Jan 12:01  |AirBnB                                 |UA5475 / UA5618
+|Philip Walton    |9 Jan          |14 Jan        |Westin Seattle                         | UA322, UA816
 |Rossen Atanassov |n/a            |n/a           |home                                   |home
 |Shane Stephens   |10 Jan 0658    |13 Jan 1722   |TBD                                    |DL2218 / DL1760
 |Simon Pieters |9 Jan|13 Jan|La Quinta Inn & Suites Seattle Downtown|FI 307 + FI 681 / FI 680 + FI 306|
 |Surma            |6 Jan          |14 Jan        |Hilton Seattle                         | BA49, BA48
-|Elliott Sprehn   |TBD            |TBD           |TBD                                    |
-|Jack Moffitt     |TBD            |TBD           |TBD                                    |
-|Philip Walton    |9 Jan          |14 Jan        |Westin Seattle                         | UA322, UA816
