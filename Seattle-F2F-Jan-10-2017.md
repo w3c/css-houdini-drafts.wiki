@@ -17,7 +17,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Chris Wilson     |n/a            |n/a           |home                                   |n/a
 |Elliott Sprehn   |TBD            |TBD           |TBD                                    |
 |Emil A Eklund    |TBD            |TBD           |TBD                                    |TBD
-|Francios Remy    |n/a            |n/a           |home                                   |home
+|Francois Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
 |Hiroshi Sakakibara | | | |
 |Ian Kilpatrick | | | |
