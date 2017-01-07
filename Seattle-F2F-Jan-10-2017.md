@@ -6,6 +6,13 @@
 ##Location
 SLU Discovery Center, 101 Westlake Ave. N., Seattle, WA 98109
 
+## Proposed Topics
+* status of Worklets
+* status of Properties and Values API
+* status of Typed OM
+* status of Custom Paint
+* status of Custom Layout
+
 ## Participants
 
 Please, put your name in this table if you plan to participate (alphabetical order by given name):
