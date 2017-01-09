@@ -32,6 +32,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Jack Moffitt     |TBD            |TBD           |TBD                                    |
 |Jet Villegas | | | |
 |L. David Baron   |9 Jan 20:48    |13 Jan 20:45  |TBD                                    |UA1688 / AS300
+|Naina Raisinghani | | | |
 |Ojan Vafai    |TBD            |TBD           |TBD                                    |TBD
 |Peter Linss      |9 Jan 15:00    |14 Jan 12:01  |AirBnB                                 |UA5475 / UA5618
 |Philip Walton    |9 Jan          |14 Jan        |Westin Seattle                         | UA322, UA816
