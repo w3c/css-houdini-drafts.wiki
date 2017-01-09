@@ -11,6 +11,8 @@ SLU Discovery Center, 101 Westlake Ave. N., Seattle, WA 98109
 * status of Properties and Values API
 * status of Typed OM
 * status of Custom Paint
+  * Review threading of custom paint issue #338.
+  * Discuss scoping of "paintWorklet" to "CSS" object. Issue: #330.
 * status of Custom Layout
 * Quick overview and status update on [Parser API](https://github.com/WICG/CSS-Parser-API) (Tab/Greg)
 
