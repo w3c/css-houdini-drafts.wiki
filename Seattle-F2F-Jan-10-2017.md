@@ -25,7 +25,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Alan Stearns     |n/a            |n/a           |home                                   |n/a
 |Bert Bos         |9 Jan 11:25    |14 Jan 12:58  |TBD                                    |DL143 / AF3653
 |Chris Wilson     |n/a            |n/a           |home                                   |n/a
-|Elliott Sprehn   |TBD            |TBD           |TBD                                    |
+|Elliott Sprehn   |9 Jan 20:00    |12 Jan 17:00  |AirBnb (Moda apartments Belltown)      |
 |Emil A Eklund    |9 Jan 19:59    |13 Jan 20:45  |Westin Seattle                         |AS 331 / AS 300
 |Francois Remy    |n/a            |n/a           |home                                   |home
 |Greg Whitworth   |n/a            |n/a           |home                                   |home
