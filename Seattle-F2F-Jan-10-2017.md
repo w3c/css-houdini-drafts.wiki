@@ -10,6 +10,7 @@ SLU Discovery Center, 101 Westlake Ave. N., Seattle, WA 98109
 * status of Worklets
 * status of Properties and Values API
 * status of Typed OM
+  * revisiting mutability
 * status of Custom Paint
   * Review threading of custom paint issue #338.
   * Discuss scoping of "paintWorklet" to "CSS" object. Issue: #330.
