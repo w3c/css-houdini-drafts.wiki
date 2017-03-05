@@ -3,6 +3,12 @@
 * Date: Tuesday, Jan 10, 2017 (immediately before the CSS WG meeting https://wiki.csswg.org/planning/seattle-2017)
 * Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:00pm as required.
 
+##Meeting Minutes
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2017Mar/0002.html): CSS Painting API Level 1
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2017Mar/0003.html): Worklets
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2017Mar/0000.html): Typed OM, Custom Properties
+* [Part IV](https://lists.w3.org/Archives/Public/public-houdini/2017Mar/0001.html): CSS Layout, Next F2F Meeting
+
 ##Location
 SLU Discovery Center, 101 Westlake Ave. N., Seattle, WA 98109
 
