@@ -21,3 +21,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Rossen Atanassov |16 Apr         |n/a           |TBD                                    |TBD
 |Simon Fraser     |Apr 11         |Apr 23        |Prince Park Tower                      |TBD
 |Rick Byers       |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
+|Rob Flack        |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
