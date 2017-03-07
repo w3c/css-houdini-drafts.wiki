@@ -1,0 +1,18 @@
+#Seattle F2F Jan 10, 2017
+* Host: BPS Ltd.
+* Date: Tuesday, April 18, 2017 (immediately before the CSS WG meeting https://wiki.csswg.org/planning/tokyo-2017)
+* Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:00pm as required.
+
+##Location
+Mita Campus, Keio University, Tokyo
+
+## Proposed Topics
+* anyone?
+
+## Participants
+
+Please, put your name in this table if you plan to participate (alphabetical order by given name):
+
+| Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
+|-----------------|---------------|--------------|---------------------------------------|-------------------------
+|Rossen Atanassov |16 Apr         |n/a           |TBD                                    |TBD
