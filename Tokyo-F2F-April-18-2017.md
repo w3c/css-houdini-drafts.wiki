@@ -15,4 +15,5 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 
 | Name            | Arrival       | Departure    | Hotel                                 | Flight info and notes
 |-----------------|---------------|--------------|---------------------------------------|-------------------------
+|L. David Baron   |Apr 15, 20:50  |Apr 22, 17:20 |Villa Fontaine - Tamachi               | ANA 854 from TSA / ANA 963 to PEK 
 |Rossen Atanassov |16 Apr         |n/a           |TBD                                    |TBD
