@@ -18,6 +18,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Alan Stearns     |16 Apr         |27 Apr        |AirBnB                                 | Delta 167/166
 |Brian Birtles    |n/a            |n/a           |(Home)                                 | n/a
 |L. David Baron   |Apr 15, 20:50  |Apr 22, 17:20 |Villa Fontaine - Tamachi               | ANA 854 from TSA / ANA 963 to PEK 
+|Emil A Eklund    |16 Apr         |27 Apr        |Westin Tokyo                           |TBD / JL 2
 |Peter Linss      |17 Apr         |22 Apr        |TBD                                    |TBD
 |Rick Byers       |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
 |Rob Flack        |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
