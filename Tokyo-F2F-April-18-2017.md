@@ -10,6 +10,10 @@
 
 For more details (how to get there, some Japanese info, etc), please refer to CSS WG [Wiki](https://wiki.csswg.org/planning/tokyo-2017)
 
+## Group Dinner 
+
+TBD (Probably going to Izakaya pub) 
+
 ## Proposed Topics
 * anyone?
 
