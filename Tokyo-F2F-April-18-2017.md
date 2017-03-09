@@ -5,7 +5,7 @@
 
 ##Location
 * Mita Campus, Keio University(慶應義塾大学 三田キャンパス), Tokyo
-  * East Research Building 6th Floor (No3 in [campus map](https://www.keio.ac.jp/en/maps/mita.html))
+  * East Research Building 6th Floor (No3 in [campus map](https://www.keio.ac.jp/en/maps/mita.html)) ([Room Info](http://mari.bpsinc.jp/~skk/tokyof2f/guide_6fd_select.pdf))
 * Address: 2-15-45 Mita, Minato-ku, Tokyo 108-8345 Japan
 
 For more details (how to get there, some Japanese info, etc), please refer to CSS WG [Wiki](https://wiki.csswg.org/planning/tokyo-2017)
