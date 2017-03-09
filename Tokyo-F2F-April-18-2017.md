@@ -1,10 +1,14 @@
 #Tokyo F2F April 18, 2017
-* Host: BPS Ltd.
+* Host: [BPS](http://www.bpsinc.jp/) Ltd.
 * Date: Tuesday, April 18, 2017 (immediately before the CSS WG meeting https://wiki.csswg.org/planning/tokyo-2017)
 * Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:00pm as required.
 
 ##Location
-Mita Campus, Keio University, Tokyo
+* Mita Campus, Keio University(慶應義塾大学 三田キャンパス), Tokyo
+  * East Research Building 6th Floor (No3 in [campus map](https://www.keio.ac.jp/en/maps/mita.html))
+* Address: 2-15-45 Mita, Minato-ku, Tokyo 108-8345 Japan
+
+For more details (how to get there, some Japanese info, etc), please refer to CSS WG [Wiki](https://wiki.csswg.org/planning/tokyo-2017)
 
 ## Proposed Topics
 * anyone?
@@ -19,6 +23,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Brian Birtles    |n/a            |n/a           |(Home)                                 | n/a
 |L. David Baron   |Apr 15, 20:50  |Apr 22, 17:20 |Villa Fontaine - Tamachi               | ANA 854 from TSA / ANA 963 to PEK 
 |Emil A Eklund    |16 Apr         |27 Apr        |Westin Tokyo                           |TBD / JL 2
+|Hiroshi Sakakibara|n/a           |n/a           |(Home)                                 |n/a
 |Peter Linss      |17 Apr         |22 Apr        |TBD                                    |TBD
 |Rick Byers       |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
 |Rob Flack        |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
