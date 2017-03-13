@@ -32,5 +32,6 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Rick Byers       |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
 |Rob Flack        |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
 |Rossen Atanassov |16 Apr         |n/a           |TBD                                    |TBD
+|Shane Stephens   |18 Apr         |28 Apr        |Ritz Carlton                           | QF 25  / QF 26
 |Simon Fraser     |Apr 11         |Apr 23        |Prince Park Tower                      |TBD
 |Simon Sapin      |Apr 15         |Apr 27        |                                       |
