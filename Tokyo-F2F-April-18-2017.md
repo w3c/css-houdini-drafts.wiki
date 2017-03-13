@@ -35,3 +35,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Shane Stephens   |18 Apr         |28 Apr        |Ritz Carlton                           | QF 25  / QF 26
 |Simon Fraser     |Apr 11         |Apr 23        |Prince Park Tower                      |TBD
 |Simon Sapin      |Apr 15         |Apr 27        |                                       |
+|Xidorn Quan      |Apr 15         |Apr 23        |TBD                                    |NH 5824 / MF 810
