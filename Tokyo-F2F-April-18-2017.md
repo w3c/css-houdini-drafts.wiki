@@ -26,6 +26,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Alan Stearns     |16 Apr         |27 Apr        |AirBnB                                 | Delta 167/166
 |Brian Birtles    |n/a            |n/a           |(Home)                                 | n/a
 |L. David Baron   |Apr 15, 20:50  |Apr 22, 17:20 |Villa Fontaine - Tamachi               | ANA 854 from TSA / ANA 963 to PEK 
+|Dean Jackson     |Apr 18         |Apr 22        |                                       |Emil's Private Jet
 |Emil A Eklund    |17 Apr         |27 Apr        |Westin Tokyo                           |JAL 910 / AA 26
 |Ian Kilpatrick   |12 Apr         |21 Apr        |Prince Park Tower                      |
 |Hiroshi Sakakibara|n/a           |n/a           |(Home)                                 |n/a
