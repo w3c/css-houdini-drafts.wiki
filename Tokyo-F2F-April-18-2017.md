@@ -31,6 +31,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Ian Kilpatrick   |12 Apr         |21 Apr        |Prince Park Tower                      |
 |Hiroshi Sakakibara|n/a           |n/a           |(Home)                                 |n/a
 |Peter Linss      |17 Apr         |22 Apr        |TBD                                    |TBD
+|Philip Walton    |15 Apr         |22 Apr        |Ritz Carlton                           |  
 |Rick Byers       |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
 |Rob Flack        |16 Apr         |22 Apr        |Westin                                 | AA 175 / 8405
 |Rossen Atanassov |16 Apr         |n/a           |TBD                                    |TBD
