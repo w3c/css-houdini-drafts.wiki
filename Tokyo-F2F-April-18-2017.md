@@ -15,7 +15,15 @@ For more details (how to get there, some Japanese info, etc), please refer to CS
 TBD (Probably going to Izakaya pub) 
 
 ## Proposed Topics
-* anyone?
+* Animation Worklet
+* Typed OM
+  - redo of unitted values
+  - array-like frustrations
+  - discussion of remaining non-TODO issues
+* Worklets - status update
+* Paint API - status update
+  - discuss CanvasFilters and what font to use
+* Properties & Values - implementation feedback
 
 ## Participants
 
