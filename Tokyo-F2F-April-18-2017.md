@@ -12,8 +12,6 @@ For more details (how to get there, some Japanese info, etc), please refer to CS
 
 ## Group Dinner 
 
-TBD (Probably going to Izakaya pub) 
-
 * Izakaya "Dan" (田町個室居酒屋　だん　本店)
   - https://r.gnavi.co.jp/g565900/ (Restaurant detailed page in Japanese)
   - [Map](https://goo.gl/maps/KgHLKSmr6Ks)
