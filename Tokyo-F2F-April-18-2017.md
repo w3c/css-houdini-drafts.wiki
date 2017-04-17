@@ -52,3 +52,4 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Xidorn Quan      |Apr 15         |Apr 23        |Airbnb                                 |NH 5824 / MF 810
 |Jack Moffitt     |Apr 16         |Apr 22        |Celestine                              |AA 175 / AA 176
 |Till Schneiderheit|April 17      |Apr 22        |Celestine                              |
+|Majid Valipour   |Apr 15         |Apr 21        |ANA InterContinental                   |
