@@ -22,9 +22,15 @@ For more details (how to get there, some Japanese info, etc), please refer to CS
   - redo of unitted values
   - array-like frustrations
   - discussion of remaining non-TODO issues
-* Worklets - status update
+* Worklets
+  - https://github.com/w3c/css-houdini-drafts/issues/374 (bikeshed)
+  - https://github.com/w3c/css-houdini-drafts/issues/376 (declarative import - opinions)
+  - Status update.
 * Paint API - status update
-  - discuss CanvasFilters and what font to use
+  - https://github.com/w3c/css-houdini-drafts/issues/348 (subset PRC2D more).
+  - https://github.com/w3c/css-houdini-drafts/issues/238 (parse & ctors?)
+  - CanvasFilter defaults, same as OffscreenCanvas?
+  - Status update.
 * Properties & Values - implementation feedback
 
 ## Participants
