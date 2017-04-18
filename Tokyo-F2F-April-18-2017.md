@@ -59,3 +59,5 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Jack Moffitt     |Apr 16         |Apr 22        |Celestine                              |AA 175 / AA 176
 |Till Schneiderheit|April 17      |Apr 22        |Celestine                              |
 |Majid Valipour   |Apr 15         |Apr 21        |ANA InterContinental                   |
+|Lea Verou        |Apr 17         |Apr 23        |Villa Fontaine - Tamachi               |
+|Chris Lilley     |Apr 17         |Apr 23        |Villa Fontaine - Tamachi               |
