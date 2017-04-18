@@ -21,7 +21,7 @@ For more details (how to get there, some Japanese info, etc), please refer to CS
 * Typed OM
   - redo of unitted values
   - array-like frustrations
-  - discussion of remaining non-TODO issues
+  - discussion of remaining non-TODO issues (https://docs.google.com/document/d/1NA020gku-tgEHMGK_8xkB6Ksfpd8ieL4z9jFoGchzbA/edit?usp=sharing)
 * Worklets
   - https://github.com/w3c/css-houdini-drafts/issues/374 (bikeshed)
   - https://github.com/w3c/css-houdini-drafts/issues/376 (declarative import - opinions)
