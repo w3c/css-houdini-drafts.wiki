@@ -55,6 +55,7 @@ Please, put your name in this table if you plan to participate (alphabetical ord
 |Shane Stephens   |18 Apr         |28 Apr        |Ritz Carlton                           | QF 25  / QF 26
 |Simon Fraser     |Apr 11         |Apr 23        |Prince Park Tower                      |TBD
 |Simon Sapin      |Apr 15         |Apr 27        |                                       |
+|Tantek (for dinner) |2017-04-18  |2017-04-21    |APA Hotel Mita                         |UA 837 / UA 838
 |Xidorn Quan      |Apr 15         |Apr 23        |Airbnb                                 |NH 5824 / MF 810
 |Jack Moffitt     |Apr 16         |Apr 22        |Celestine                              |AA 175 / AA 176
 |Till Schneiderheit|April 17      |Apr 22        |Celestine                              |
