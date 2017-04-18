@@ -1,9 +1,9 @@
-#Tokyo F2F April 18, 2017
+# Tokyo F2F April 18, 2017
 * Host: [BPS](http://www.bpsinc.jp/) Ltd.
 * Date: Tuesday, April 18, 2017 (immediately before the CSS WG meeting https://wiki.csswg.org/planning/tokyo-2017)
 * Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:00pm as required.
 
-##Location
+## Location
 * Mita Campus, Keio University(慶應義塾大学 三田キャンパス), Tokyo
   * East Research Building 6th Floor (No3 in [campus map](https://www.keio.ac.jp/en/maps/mita.html)) ([Room Info](http://mari.bpsinc.jp/~skk/tokyof2f/guide_6fd_select.pdf))
 * Address: 2-15-45 Mita, Minato-ku, Tokyo 108-8345 Japan
