@@ -1,9 +1,10 @@
 This is the CSS Houdini's planning space. See also [How to host a CSS Working Group meeting](https://wiki.csswg.org/planning/hosting)
 
 ## Upcoming Meetings
-* 2017-04-18 [Tokyo F2F April 18 2017](Tokyo-F2F-April-18-2017) BPS Ltd. Tokyo, Japan
+* 2017-08-01 [Paris F2F August 1st 2017](Paris-F2F-August-1st-2017) Mozilla Paris, France
 
 ## Past Meetings
+* 2017-04-18 [Tokyo F2F April 18 2017](Tokyo-F2F-April-18-2017) BPS Ltd. Tokyo, Japan
 * 2017-01-10 [Seattle F2F Jan 2017](Seattle-F2F-Jan-10-2017) Microsoft, Seattle 
 * 2016-09-22 [TPAC F2F September 2016](TPAC-F2F-September-2016) Lisbon, Portugal 
 * 2016-05-12..13 [San Francisco F2F May 2016](San-Francisco-F2F-May-12-13-2016) (Google, San Francisco)
