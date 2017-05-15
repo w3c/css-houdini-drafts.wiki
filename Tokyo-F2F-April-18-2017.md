@@ -2,6 +2,11 @@
 * Date: Tuesday, April 18, 2017 (immediately before the CSS WG meeting https://wiki.csswg.org/planning/tokyo-2017)
 * Times: Doors will open from 8:30am. Meeting can run from 9:00am-6:00pm as required.
 
+## Meeting Minutes
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2017May/0000.html): Worklets, Animation Worklet
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2017May/0001.html): Typed OM
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2017May/0002.html): Paint API, Properties & Values
+
 ## Location
 
 * Mita Campus, Keio University(慶應義塾大学 三田キャンパス), Tokyo
