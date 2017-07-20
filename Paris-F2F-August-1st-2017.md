@@ -25,7 +25,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 <!-- * Jen Simmons -->
 <!-- * Jet Villegas -->
 <!-- * Koji Ishii -->
-<!-- * L. David Baron -->
+* L. David Baron
 <!-- * Melanie Richards -->
 <!-- * Myles C. Maxfield -->
 <!-- * Naina Raisinghani -->
