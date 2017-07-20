@@ -37,5 +37,5 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Till Schneidereit
 * Greg Whitworth
 * Surma
-<!-- * Tab Atkins -->
+* Tab Atkins
 <!-- * Daniel Glazman -->
