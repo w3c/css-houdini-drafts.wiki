@@ -6,3 +6,9 @@
 Mozilla Paris, 16bis Boulevard Montmartre, 75009 Paris, France
 
 See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important directions on finding and entering the space.
+
+## Participants
+
+* Jack Moffit
+* Simon Sapin
+* Till Schneidereit
