@@ -9,9 +9,33 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 
 ## Participants
 
-* Jack Moffit
+* Alan Stearns
+<!-- * Benjamin De Cock -->
+<!-- * Bert -->
+<!-- * Brian Birtles -->
+<!-- * Dave Cramer -->
+<!-- * Dean Jackson -->
+<!-- * Emil A Eklund -->
+<!-- * Eric Willigers -->
+<!-- * fantasai -->
+<!-- * Florian Rivoal -->
+* Francois Remy
+* Geoffrey Sneddon
+* Jack Moffitt
+<!-- * Jen Simmons -->
+<!-- * Jet Villegas -->
+<!-- * Koji Ishii -->
+<!-- * L. David Baron -->
+<!-- * Melanie Richards -->
+<!-- * Myles C. Maxfield -->
+<!-- * Naina Raisinghani -->
+<!-- * Peter Linss -->
+<!-- * Rachel Andrew -->
+<!-- * Rob Flack -->
+* Rossen Atanassov
 * Simon Sapin
 * Till Schneidereit
-* Alan Stearns
+* Greg Whitworth
 * Surma
-* Geoffrey Sneddon
+<!-- * Tab Atkins -->
+<!-- * Daniel Glazman -->
