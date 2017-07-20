@@ -15,7 +15,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 <!-- * Brian Birtles -->
 <!-- * Dave Cramer -->
 <!-- * Dean Jackson -->
-<!-- * Emil A Eklund -->
+* Emil A Eklund
 <!-- * Eric Willigers -->
 <!-- * fantasai -->
 <!-- * Florian Rivoal -->
