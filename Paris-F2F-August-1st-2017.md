@@ -12,3 +12,4 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Jack Moffit
 * Simon Sapin
 * Till Schneidereit
+* Surma
