@@ -14,3 +14,4 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Till Schneidereit
 * Alan Stearns
 * Surma
+* Geoffrey Sneddon
