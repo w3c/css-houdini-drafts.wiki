@@ -28,7 +28,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * L. David Baron
 <!-- * Melanie Richards -->
 <!-- * Myles C. Maxfield -->
-<!-- * Naina Raisinghani -->
+* Naina Raisinghani
 <!-- * Peter Linss -->
 <!-- * Rachel Andrew -->
 <!-- * Rob Flack -->
