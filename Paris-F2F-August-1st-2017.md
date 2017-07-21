@@ -31,7 +31,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Naina Raisinghani
 <!-- * Peter Linss -->
 <!-- * Rachel Andrew -->
-<!-- * Rob Flack -->
+* Rob Flack
 * Rossen Atanassov
 * Simon Sapin
 * Till Schneidereit
