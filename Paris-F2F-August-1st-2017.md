@@ -29,7 +29,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 <!-- * Melanie Richards -->
 <!-- * Myles C. Maxfield -->
 * Naina Raisinghani
-<!-- * Peter Linss -->
+* Peter Linss
 <!-- * Rachel Andrew -->
 * Rob Flack
 * Rossen Atanassov
