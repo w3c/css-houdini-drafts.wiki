@@ -40,3 +40,11 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Tab Atkins
 * fantasai
 <!-- * Daniel Glazman -->
+
+## Proposed Topics
+* status of Typed OM
+  * Should StyleMap be case sensitive? https://github.com/w3c/css-houdini-drafts/issues/309
+  * CSSURLImageValue https://github.com/w3c/css-houdini-drafts/issues/424 
+* Status of Custom Paint
+  * APIs should not be exposed in worklets - https://github.com/w3c/css-houdini-drafts/issues/237
+
