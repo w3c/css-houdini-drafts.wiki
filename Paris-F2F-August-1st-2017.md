@@ -24,7 +24,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Jack Moffitt
 <!-- * Jen Simmons -->
 <!-- * Jet Villegas -->
-<!-- * Koji Ishii -->
+* Koji Ishii
 * L. David Baron
 <!-- * Melanie Richards -->
 <!-- * Myles C. Maxfield -->
