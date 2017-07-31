@@ -39,6 +39,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Surma
 * Tab Atkins
 * fantasai
+* Eric Willigers
 <!-- * Daniel Glazman -->
 
 ## Proposed Topics
