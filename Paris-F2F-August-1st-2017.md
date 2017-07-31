@@ -21,6 +21,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 <!-- * Florian Rivoal -->
 * Francois Remy
 * Geoffrey Sneddon
+* Ian Kilpatrick
 * Jack Moffitt
 <!-- * Jen Simmons -->
 <!-- * Jet Villegas -->
@@ -49,5 +50,10 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Status of Custom Paint
   * APIs should not be exposed in worklets - https://github.com/w3c/css-houdini-drafts/issues/237
 * Status of Custom Layout
+  * Quick review of Box tree Fixes section.
+  * Discussion of inlineSize for servo?
+  * Review of integration with other modules.
+  * How baselines should work.
+  * Do we want an API on a LineFragment? I.e. where did gylphs end up on the line.  
 * Status of Animation Worklet
 
