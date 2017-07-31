@@ -11,7 +11,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 
 * Alan Stearns
 <!-- * Benjamin De Cock -->
-<!-- * Bert -->
+* Bert
 * Brian Birtles
 <!-- * Dave Cramer -->
 * Dean Jackson
