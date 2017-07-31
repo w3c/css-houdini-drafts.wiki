@@ -42,6 +42,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * fantasai
 * Eric Willigers
 <!-- * Daniel Glazman -->
+* Sergio Villar Senin
 
 ## Proposed Topics
 * status of Typed OM
