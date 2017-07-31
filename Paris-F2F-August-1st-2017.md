@@ -43,6 +43,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Eric Willigers
 <!-- * Daniel Glazman -->
 * Sergio Villar Senin
+* Frédéric Wang
 
 ## Proposed Topics
 * status of Typed OM
