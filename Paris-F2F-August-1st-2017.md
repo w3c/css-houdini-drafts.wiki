@@ -51,6 +51,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
   * CSSURLImageValue https://github.com/w3c/css-houdini-drafts/issues/424 
 * Status of Custom Paint
   * APIs should not be exposed in worklets - https://github.com/w3c/css-houdini-drafts/issues/237
+  * Speculative evaluation - https://github.com/w3c/css-houdini-drafts/issues/406
 * Status of Custom Layout
   * Quick review of Box tree Fixes section.
   * Discussion of inlineSize for servo?
