@@ -39,6 +39,7 @@ See [Mozilla Paris wiki](https://wiki.mozilla.org/Paris) for important direction
 * Greg Whitworth
 * Surma
 * Tab Atkins
+* Tantek Çelik
 * fantasai
 * Eric Willigers
 <!-- * Daniel Glazman -->
