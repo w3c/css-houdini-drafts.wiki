@@ -1,6 +1,11 @@
 * Host: Mozilla
 * Date: Tuesday, August 1st, 2017 (immediately before the CSS WG meeting https://wiki.csswg.org/planning/paris-2017)
 
+## Meeting Minutes
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2017Aug/0001.html): AnimationWorklet, TypedOM
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2017Aug/0002.html): CSS Properties & Values, Custom Paint 
+* [Part III](https://lists.w3.org/Archives/Public/public-houdini/2017Aug/0003.html): Layout Worklets, Future Meetings 
+
 ## Location
 
 Mozilla Paris, 16bis Boulevard Montmartre, 75009 Paris, France
