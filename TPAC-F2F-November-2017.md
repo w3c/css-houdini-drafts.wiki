@@ -1,5 +1,5 @@
 * Host: W3C
-* Date: Thursday, November 11th, 2017 (after the CSS WG meeting https://wiki.csswg.org/planning/tpac-2017)
+* Date: Thursday, November 9th, 2017 (after the CSS WG meeting https://wiki.csswg.org/planning/tpac-2017)
 
 ## Meeting Minutes
 
