@@ -12,5 +12,12 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Naina Raisinghani
 
 ## Proposed Topics
+### Typed OM
+### Properties and Values
+### Custom Layout
+### Custom Paint
+1. [WORKLETS] https://github.com/w3c/css-houdini-drafts/pull/472 
+### Animation Worklet
+
 
 
