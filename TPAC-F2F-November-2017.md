@@ -1,5 +1,6 @@
 * Host: W3C
 * Date: Thursday, November 9th, 2017 (after the CSS WG meeting https://wiki.csswg.org/planning/tpac-2017)
+* Time: ???
 
 ## Meeting Minutes
 
@@ -13,7 +14,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Simon Fraser
 * Lea Verou
 * Chris Lilley
-* Tantek Çelik
+* Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
 
 ## Proposed Topics
 ### Typed OM
