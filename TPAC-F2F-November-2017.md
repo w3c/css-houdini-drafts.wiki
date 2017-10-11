@@ -10,11 +10,12 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 ## Participants
 
-* Naina Raisinghani
-* Simon Fraser
-* Lea Verou
 * Chris Lilley
+* fantasai
+* Lea Verou
+* Naina Raisinghani
 * Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
+* Simon Fraser
 
 ## Proposed Topics
 ### Typed OM
