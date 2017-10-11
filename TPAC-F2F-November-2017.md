@@ -10,6 +10,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 ## Participants
 
 * Naina Raisinghani
+* Simon Fraser
 
 ## Proposed Topics
 ### Typed OM
