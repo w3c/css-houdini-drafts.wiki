@@ -11,6 +11,8 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 * Naina Raisinghani
 * Simon Fraser
+* Lea Verou
+* Chris Lilley
 
 ## Proposed Topics
 ### Typed OM
