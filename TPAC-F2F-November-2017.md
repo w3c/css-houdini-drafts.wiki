@@ -13,6 +13,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Simon Fraser
 * Lea Verou
 * Chris Lilley
+* Tantek Çelik
 
 ## Proposed Topics
 ### Typed OM
