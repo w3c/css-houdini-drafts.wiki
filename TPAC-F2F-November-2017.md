@@ -13,6 +13,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 * Chris Lilley
 * fantasai
+* Francois Remy
 * Lea Verou
 * Naina Raisinghani
 * Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
