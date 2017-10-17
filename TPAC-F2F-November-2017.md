@@ -9,16 +9,17 @@
 
 Burlingame, CA, USA at the Hyatt Regency SFO
 
-## Participants
+## Participants (alpha by first name)
 
+* Alan Stearns (for at least some of the day)
 * Chris Lilley
 * fantasai
 * Francois Remy
 * Lea Verou
 * Naina Raisinghani
-* Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
+* Rossen Atanassov
 * Simon Fraser
-* Alan Stearns (for at least some of the day)
+* Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
 
 ## Proposed Topics
 ### Typed OM
