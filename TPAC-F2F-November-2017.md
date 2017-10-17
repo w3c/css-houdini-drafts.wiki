@@ -22,6 +22,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Rossen Atanassov
 * Simon Fraser
 * Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
+* Greg Whitworth
 
 ## Proposed Topics
 ### Typed OM
