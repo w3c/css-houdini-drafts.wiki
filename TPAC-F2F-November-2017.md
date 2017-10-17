@@ -13,6 +13,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 * Alan Stearns (for at least some of the day)
 * Chris Lilley
+* Emil A Eklund
 * fantasai
 * Francois Remy
 * L. David Baron (though maybe in AC meeting instead starting at 15:00)
