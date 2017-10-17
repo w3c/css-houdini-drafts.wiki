@@ -15,6 +15,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Chris Lilley
 * fantasai
 * Francois Remy
+* L. David Baron (though maybe in AC meeting instead starting at 15:00)
 * Lea Verou
 * Naina Raisinghani
 * Rossen Atanassov
