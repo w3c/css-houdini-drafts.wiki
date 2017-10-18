@@ -29,6 +29,9 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 1. Font Family Name doesn't uniquely identify a font face (https://github.com/w3c/css-houdini-drafts/issues/405)
 1. Spec up ColorValue (https://github.com/w3c/css-houdini-drafts/issues/159)
 1. APIs not exposed in Worklets (https://github.com/w3c/css-houdini-drafts/issues/237)
+1. Add spec text for arraylike<CSSTransformComponent> in CSSTransformValue
+   * this is blocked by: heycam/webidl#345
+   * Add spec text for arraylike<CSSTransformComponent> in CSSTransformValue
 
 ### Properties and Values
 ### Custom Layout
