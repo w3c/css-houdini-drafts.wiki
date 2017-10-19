@@ -25,6 +25,11 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Greg Whitworth
 
 ## Proposed Topics
+### Properties and Values
+1.  What is the computed value of a <transform-list> in the middle of a layout dependent matrix decomposed interpolation? https://github.com/w3c/css-houdini-drafts/issues/425
+1. var() references to <length> type properties with font-relative lengths https://github.com/w3c/css-houdini-drafts/issues/315
+1. define how typed custom properties influence @supports https://github.com/w3c/css-houdini-drafts/issues/118
+
 ### Typed OM
 1. Font Family Name doesn't uniquely identify a font face (https://github.com/w3c/css-houdini-drafts/issues/405)
 1. Spec up ColorValue (https://github.com/w3c/css-houdini-drafts/issues/159)
@@ -33,7 +38,6 @@ Burlingame, CA, USA at the Hyatt Regency SFO
    * this is blocked by: heycam/webidl#345
    * Add spec text for arraylike<CSSTransformComponent> in CSSTransformValue
 
-### Properties and Values
 ### Custom Layout
 ### Custom Paint
 1. [WORKLETS] https://github.com/w3c/css-houdini-drafts/pull/472 
