@@ -19,6 +19,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * L. David Baron (though maybe in AC meeting instead starting at 15:00)
 * Lea Verou
 * Naina Raisinghani
+* Peter Linss
 * Rossen Atanassov
 * Simon Fraser
 * Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
