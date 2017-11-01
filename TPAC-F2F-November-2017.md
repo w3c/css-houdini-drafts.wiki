@@ -24,6 +24,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 * Simon Fraser
 * Tantek Çelik (strongly prefer Thursday morning, conflict: AC meeting Thursday afternoon)
 * Greg Whitworth
+* Xidorn Quan
 
 ## Proposed Topics
 ### Properties and Values
