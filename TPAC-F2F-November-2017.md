@@ -36,11 +36,13 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 1. Font Family Name doesn't uniquely identify a font face (https://github.com/w3c/css-houdini-drafts/issues/405)
 1. Spec up ColorValue (https://github.com/w3c/css-houdini-drafts/issues/159)
 1. What should CSSNumericValue.type() do? (https://github.com/w3c/css-houdini-drafts/issues/482)
-
 1. APIs not exposed in Worklets (https://github.com/w3c/css-houdini-drafts/issues/237)
 1. Add spec text for arraylike<CSSTransformComponent> in CSSTransformValue
    * this is blocked by: heycam/webidl#345
    * Add spec text for arraylike<CSSTransformComponent> in CSSTransformValue
+1. Simplifying expressions in CSSMathValue subclasses (https://github.com/w3c/css-houdini-drafts/issues/503)
+1. Do CSSMathValue subclasses copy their constructor arguments? (https://github.com/w3c/css-houdini-drafts/issues/494)
+
 
 ### Custom Layout
 ### Custom Paint
