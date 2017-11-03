@@ -46,7 +46,8 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 ### Custom Layout
 ### Custom Paint
-1. [WORKLETS] https://github.com/w3c/css-houdini-drafts/pull/472 
+1. [worklets] https://github.com/w3c/css-houdini-drafts/pull/472 
+1. [worklets] restrict worklets to SecureContexts https://github.com/w3c/css-houdini-drafts/issues/505
 ### Animation Worklet
 
 
