@@ -13,6 +13,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 * Alan Stearns (for at least some of the day)
 * Chris Lilley
+* Daniel Holbert
 * Emil A Eklund
 * fantasai
 * Francois Remy
