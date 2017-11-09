@@ -1,6 +1,7 @@
 * Host: W3C
 * Date: Thursday, November 9th, 2017 (after the CSS WG meeting https://wiki.csswg.org/planning/tpac-2017)
-* Time: ???
+* Time: 9:00 am
+* Room: ???
 * Remote participation: ??? (would be good for folks in NZ | SYD who are not otherwise coming to TPAC)
 
 ## Meeting Minutes
