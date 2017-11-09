@@ -51,6 +51,8 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 ### Custom Paint
 1. [worklets] https://github.com/w3c/css-houdini-drafts/pull/472 
 1. [worklets] restrict worklets to SecureContexts https://github.com/w3c/css-houdini-drafts/issues/505
+1. What to do with unresponsive scripts? - https://github.com/w3c/css-houdini-drafts/issues/507
+1. Concrete object size should be the snapped pixel size? - https://github.com/w3c/css-houdini-drafts/issues/508
 ### Animation Worklet
 
 
