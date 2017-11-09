@@ -31,7 +31,7 @@ Burlingame, CA, USA at the Hyatt Regency SFO
 
 ## Proposed Topics
 ### Properties and Values
-1.  What is the computed value of a <transform-list> in the middle of a layout dependent matrix decomposed interpolation? https://github.com/w3c/css-houdini-drafts/issues/425
+1.  What is the computed value of a `<transform-list>` in the middle of a layout dependent matrix decomposed interpolation? https://github.com/w3c/css-houdini-drafts/issues/425
 1. var() references to <length> type properties with font-relative lengths https://github.com/w3c/css-houdini-drafts/issues/315
 1. define how typed custom properties influence @supports https://github.com/w3c/css-houdini-drafts/issues/118
 1. https://github.com/w3c/css-houdini-drafts/issues/453
