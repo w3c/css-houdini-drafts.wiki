@@ -1,0 +1,28 @@
+* Host: Google
+* Date: Monday, July 2nd, 2018 (after the CSS WG meeting https://wiki.csswg.org/planning/sydney-2018)
+* Time: 9:00 am
+* Room: Arvo in Google ODI Building
+* Remote participation: we'll setup Webex call
+
+## Meeting Minutes
+
+## Location
+
+1 Darling Island Rd, Pyrmont, NSW 2009, Australia
+
+## Participants (alpha by first name)
+
+
+## Proposed Topics
+### Properties and Values
+
+### Typed OM
+
+### Custom Layout
+
+### Custom Paint
+
+### Animation Worklet
+
+
+
