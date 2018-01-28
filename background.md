@@ -18,4 +18,4 @@ http://marcj.github.io/css-element-queries/
 
 Grid Style Sheets adds a new layout system:
 
-http://gridstylesheets.org/
+https://web.archive.org/web/20170610012640/http://gridstylesheets.org/
