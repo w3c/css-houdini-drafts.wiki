@@ -2,6 +2,7 @@ This is the CSS Houdini's planning space. See also [How to host a CSS Working Gr
 
 ## Upcoming Meetings
 * 2018-07-02 [Sydney F2F July 2018](Sydney-F2F-July-2018) Google Sydney, Australia
+* 2018-04-09 [Berlin F2F April 2018](Berlin-F2F-April-2018) Neue Mälzerei, Berlin, Germany
 
 ## Past Meetings
 * 2017-11-09 9:00-12:00 [TPAC 2017 Burlingame F2F November 9th 2017](https://github.com/w3c/css-houdini-drafts/wiki/TPAC-F2F-November-2017) Hyatt Regency San Francisco Airport, room Cypress C
