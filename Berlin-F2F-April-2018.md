@@ -12,4 +12,8 @@ See [CSS meeting page](https://wiki.csswg.org/planning/berlin-2018) for logistic
 * [Which Workers to expose to?](https://github.com/w3c/css-houdini-drafts/issues/632) - currently all, because why not; should we be more selective and only expose when necessary?
 ## Custom Layout
 ## Custom Paint
+* [ident vs. custom ident](https://github.com/w3c/css-houdini-drafts/issues/729)
+* [JS export vs. registerBlah](https://github.com/w3c/css-houdini-drafts/issues/564)
+* [Make paint invalidation non-normative or something?](https://github.com/w3c/css-houdini-drafts/issues/447)
+* [callback interface vs. not](https://github.com/w3c/css-houdini-drafts/issues/743)
 ## Animation Worklet
