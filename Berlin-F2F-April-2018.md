@@ -3,6 +3,13 @@ See [CSS meeting page](https://wiki.csswg.org/planning/berlin-2018) for logistic
 # Agenda
 
 ## Typed OM
+* Approve URL handling/design
+	1. overall structure - generic featureless CSSURLValue class, several independent classes for things that urls can represent
+	2. Loading and absolutization timing
+* [Reifying style values](https://drafts.css-houdini.org/css-typed-om/#reify-stylevalue) - everyone happy with the approach?
+* [Forwards-compat design choices](https://github.com/w3c/css-houdini-drafts/issues/735) - like this, or some other method? Or live with the eventual constraints it'll place on CSS design?
+* [Which string type?](https://github.com/w3c/css-houdini-drafts/issues/687) - DOMString, USVString, or CSSOMString?
+* [Which Workers to expose to?](https://github.com/w3c/css-houdini-drafts/issues/632) - currently all, because why not; should we be more selective and only expose when necessary?
 ## Custom Layout
 ## Custom Paint
 ## Animation Worklet
