@@ -19,6 +19,7 @@ See [CSS meeting page](https://wiki.csswg.org/planning/berlin-2018) for logistic
 * [Naming!](https://github.com/w3c/css-houdini-drafts/issues/748)
    * Anything name changes while we are at it?
 * [CSS Compat with writing modes](https://github.com/w3c/css-houdini-drafts/issues/749)
+* [Promise vs. Generator design](https://github.com/w3c/css-houdini-drafts/issues/750)
 ## Custom Paint
 * [ident vs. custom ident](https://github.com/w3c/css-houdini-drafts/issues/729)
 * [JS export vs. registerBlah](https://github.com/w3c/css-houdini-drafts/issues/564)
