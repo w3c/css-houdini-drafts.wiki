@@ -24,3 +24,6 @@ See [CSS meeting page](https://wiki.csswg.org/planning/berlin-2018) for logistic
 * [Make paint invalidation non-normative or something?](https://github.com/w3c/css-houdini-drafts/issues/447)
 * [callback interface vs. not](https://github.com/w3c/css-houdini-drafts/issues/743)
 ## Animation Worklet
+* [Explicit state object replacing old onDestrory callabck](https://github.com/WICG/animation-worklet/issues/87)
+* Implementation status update and plans for origin trial
+* Request to move the spec from WICG to WG as FPWD
