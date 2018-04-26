@@ -1,6 +1,10 @@
 See [CSS meeting page](https://wiki.csswg.org/planning/berlin-2018) for logistics.
 
 # Agenda
+## Meeting Minutes
+* [Part 1](https://lists.w3.org/Archives/Public/public-houdini/2018Apr/0000.html): Typed OM
+* [Part 2](https://lists.w3.org/Archives/Public/public-houdini/2018Apr/0001.html): Custom Layouts
+* [Part 3](https://lists.w3.org/Archives/Public/public-houdini/2018Apr/0002.html): Custom Paint, Animation Worklets, Paint API, Typed OM, Worklets 
 
 ## Typed OM
 * Approve URL handling/design
