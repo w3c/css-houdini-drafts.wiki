@@ -1,4 +1,4 @@
-###Use Cases for Font Metrics APIs from a Math Polyfilling Perspective (Peter Krautzberger)
+### Use Cases for Font Metrics APIs from a Math Polyfilling Perspective (Peter Krautzberger)
 
 For polyfilling complex layout such as mathematical or chemical equations, the dimensions of glyph bounding boxes are necessary to calculate correct placement of, e.g., surds, multiscripts, reaction arrows etc. Most JavaScript libraries for math layout generate the relevant data for specific fonts during development and then have to load this data (along with webfonts if necessary).
 
