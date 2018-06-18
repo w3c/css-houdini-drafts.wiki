@@ -15,6 +15,7 @@
 See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants) for travel details.
 
 * L. David Baron
+* Tab Atkins-Bittner
 
 ## Proposed Topics
 ### Properties and Values
