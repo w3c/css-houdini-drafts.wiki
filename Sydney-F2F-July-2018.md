@@ -15,6 +15,7 @@
 See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants) for travel details.
 
 * Alan Stearns
+* Brian Birtles
 * Chris Lilley
 * Emil A Eklund
 * Francois REMY
