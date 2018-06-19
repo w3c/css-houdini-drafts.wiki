@@ -22,6 +22,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Francois REMY
 * L. David Baron
 * Peter Linss
+* Rachel Andrew
 * Rossen Atanassov
 * Shane Stephens
 * Tab Atkins-Bittner
