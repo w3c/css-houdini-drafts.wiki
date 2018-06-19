@@ -18,6 +18,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Brian Birtles
 * Chris Lilley
 * Emil A Eklund
+* Eric Willigers
 * Francois REMY
 * L. David Baron
 * Peter Linss
