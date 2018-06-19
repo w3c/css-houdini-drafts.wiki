@@ -21,6 +21,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Francois REMY
 * L. David Baron
 * Tab Atkins-Bittner
+* fantasai
 
 ## Proposed Topics
 ### Properties and Values
