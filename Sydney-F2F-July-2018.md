@@ -20,6 +20,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Emil A Eklund
 * Eric Willigers
 * Francois REMY
+* Koji Ishii
 * L. David Baron
 * Peter Linss
 * Philip Walton
