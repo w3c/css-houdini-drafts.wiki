@@ -22,6 +22,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Emilio Cobos Álvarez
 * Eric Willigers
 * Francois REMY
+* Ian Kilpatrick
 * Koji Ishii
 * L. David Baron
 * Peter Linss
