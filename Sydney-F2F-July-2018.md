@@ -25,6 +25,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Ian Kilpatrick
 * Koji Ishii
 * L. David Baron
+* Lea Verou
 * Peter Linss
 * Philip Walton
 * Rachel Andrew
