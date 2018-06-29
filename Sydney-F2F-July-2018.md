@@ -18,6 +18,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Brian Birtles
 * Cameron McCormack
 * Chris Lilley
+* Dean Jackson
 * Emil A Eklund
 * Emilio Cobos Álvarez
 * Eric Willigers
