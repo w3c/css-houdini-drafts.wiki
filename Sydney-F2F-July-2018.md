@@ -48,7 +48,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
     - `layoutNextFragment` -> `layout`?
  - [Promises vs. Generators](https://github.com/w3c/css-houdini-drafts/issues/750)
  - [Bikeshedding % naming](https://github.com/w3c/css-houdini-drafts/issues/437)
- - Intrinsic sizes and orthog. writing modes behaviour.
+ - [Intrinsic sizes and orthog. writing modes behaviour.](https://github.com/w3c/css-houdini-drafts/issues/776)
  - [Missing fragments and absolute/fixed position children.](https://github.com/w3c/css-houdini-drafts/issues/775)
 ### Custom Paint
 
