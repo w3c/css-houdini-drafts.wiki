@@ -33,6 +33,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Rossen Atanassov
 * Shane Stephens
 * Tab Atkins-Bittner
+* [Tantek Çelik](http://tantek.com/)
 * Xidorn Quan
 * fantasai
 
