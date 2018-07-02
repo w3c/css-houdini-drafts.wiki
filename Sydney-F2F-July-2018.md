@@ -22,6 +22,7 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Emil A Eklund
 * Emilio Cobos Álvarez
 * Eric Willigers
+* fantasai
 * Francois REMY
 * Ian Kilpatrick
 * Koji Ishii
@@ -35,7 +36,6 @@ See [CSS Meeting Wiki](https://wiki.csswg.org/planning/sydney-2018#participants)
 * Tab Atkins-Bittner
 * [Tantek Çelik](http://tantek.com/)
 * Xidorn Quan
-* fantasai
 
 ## Proposed Topics
 ### Properties and Values
