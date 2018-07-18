@@ -5,6 +5,8 @@
 * Remote participation: we'll setup Webex call
 
 ## Meeting Minutes
+* [Part I](https://lists.w3.org/Archives/Public/public-houdini/2018Jul/0000.html)
+* [Part II](https://lists.w3.org/Archives/Public/public-houdini/2018Jul/0001.html)
 
 ## Location
 
