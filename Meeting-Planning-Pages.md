@@ -1,7 +1,7 @@
 This is the CSS Houdini's planning space. See also [How to host a CSS Working Group meeting](https://wiki.csswg.org/planning/hosting)
 
 ## Upcoming Meetings
-* 2018-10-25 [TPAC 2018](https://www.w3.org/2018/10/TPAC/Overview.html) Lyon, France
+* 2018-10-25 [TPAC F2F November 2018] Lyon, France
 
 ## Past Meetings
 * 2018-07-02 [Sydney F2F July 2018](Sydney-F2F-July-2018) Google Sydney, Australia
