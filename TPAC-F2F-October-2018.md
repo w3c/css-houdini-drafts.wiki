@@ -9,3 +9,4 @@
 # Participants (alpha by first name)
 
 # Proposed Topics
+* [Revised proposal of font metrics for each character](https://github.com/w3c/css-houdini-drafts/issues/828)
