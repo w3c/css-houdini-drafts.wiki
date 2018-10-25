@@ -19,3 +19,4 @@
 * AnimationWorklet
   * Status update
   * [Input for AnimationWorklet Proposal](https://github.com/w3c/csswg-drafts/issues/2493#issuecomment-422109535)
+* [Reviving proposal for declarative property registration](https://github.com/w3c/css-houdini-drafts/issues/137)
