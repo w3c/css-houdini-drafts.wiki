@@ -15,3 +15,7 @@
   * Overview of updated changes in spec.
   * Revisit layoutNextFragment() -> layout() (https://github.com/w3c/css-houdini-drafts/issues/760)
 * [Typed OM issues](https://github.com/w3c/css-houdini-drafts/issues?utf8=%E2%9C%93&q=+is%3Aissue+label%3AAgenda%2B+)
+
+* AnimationWorklet
+  * Status update
+  * [Input for AnimationWorklet Proposal](https://github.com/w3c/csswg-drafts/issues/2493#issuecomment-422109535)
