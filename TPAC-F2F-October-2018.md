@@ -10,3 +10,7 @@
 
 # Proposed Topics
 * [Revised proposal of font metrics for each character](https://github.com/w3c/css-houdini-drafts/issues/828)
+
+* CSS Layout API
+  * Overview of updated changes in spec.
+  * Revisit layoutNextFragment() -> layout() (https://github.com/w3c/css-houdini-drafts/issues/760)
