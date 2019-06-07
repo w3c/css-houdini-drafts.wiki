@@ -14,3 +14,7 @@
 * Animation
 
    * [#850](https://github.com/w3c/css-houdini-drafts/issues/850): Avoid StatefulAnimatior/StatelessAnimator superclass and use existence of state() function
+
+* Proposals for new specs
+
+    * [#857](https://github.com/w3c/css-houdini-drafts/issues/857) Custom functions for modifying CSS values
